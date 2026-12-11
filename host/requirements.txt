@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pyserial
+sounddevice
+tensorflow
+tensorflow_hub
+setuptools<81
