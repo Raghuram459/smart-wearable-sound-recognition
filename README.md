@@ -6,6 +6,10 @@ A low-cost wearable prototype that helps deaf and hard-of-hearing people notice 
 
 Built for the **BACSE324 - Embedded System and Architecture** course project (Fall 2026).
 
+![Prototype circuit](docs/images/circuit.jpeg)
+![OLED showing live status](docs/images/oled-silence.jpeg)
+![OLED recognising a sound](docs/images/oled-recognition.jpeg)
+
 ## What this project includes
 - Hardware prototype: ESP32, INMP441 I2S mic, OLED, vibration motor with BC547 driver and button.
 - ESP32 firmware: I2S audio capture, serial streaming, OLED display and non-blocking vibration patterns.
